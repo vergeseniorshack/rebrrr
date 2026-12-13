@@ -1,0 +1,40 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "zecured-zcash-ops"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+orchard.workspace = true
+zcash_protocol.workspace = true
+zcash_primitives.workspace = true
+zcash_keys.workspace = true
+zcash_address.workspace = true
+zcash_client_backend.workspace = true
+pczt.workspace = true
+zip321.workspace = true
+pasta_curves.workspace = true
+incrementalmerkletree.workspace = true
+zcash_note_encryption.workspace = true
+rand_010.workspace = true
+blake2b_simd.workspace = true
+blake3.workspace = true
+anyhow.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+tonic.workspace = true
+tokio.workspace = true
+serde.workspace = true
+
+[features]
+# DEMO ONLY: helpers for the threshold demo's "compromised" signer (see zecured-node's `demo`).
+demo = []
+
+[dev-dependencies]
+zecured-threshold = { path = "../threshold" }
+sha2 = "0.10"
+rand_core_06 = { workspace = true }
+serde_json = { workspace = true }

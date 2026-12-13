@@ -1,0 +1,47 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "zecured-coordinator"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# TEST ONLY: honour the `test-withhold-next-broadcast` flag file (docs/TESTING.md, expiry and
+# rebuild path). Never enable it in a demo or production build.
+test-hooks = []
+# DEMO ONLY: the separate theft demo (review T3-6): `Coordinator::demo_steal`, a sweep signed by
+# three compromised nodes and broadcast without a commitment on Base.
+demo-tier3 = []
+
+[dependencies]
+zecured-node = { path = "../node" }
+zecured-zcash-ops = { path = "../zcash-ops" }
+zecured-threshold = { path = "../threshold" }
+zecured-policy = { path = "../policy" }
+zecured-base = { path = "../base-client" }
+zecured-deposit-witness = { path = "../deposit-witness" }
+orchard.workspace = true
+pczt.workspace = true
+reddsa.workspace = true
+zcash_protocol.workspace = true
+zcash_primitives.workspace = true
+zcash_keys.workspace = true
+# GetTransaction status codes (I-5); both are already dependencies of zecured-zcash-ops.
+zcash_client_backend.workspace = true
+tonic.workspace = true
+alloy.workspace = true
+reqwest.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+hex.workspace = true
+rand_core_06.workspace = true
+base64 = "0.22"
+futures = "0.3"
+
+[dev-dependencies]
+axum.workspace = true

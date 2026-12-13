@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# The code is written to 120 columns (like contracts/foundry.toml).
+max_width = 120
+chain_width = 100
+fn_call_width = 100

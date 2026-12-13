@@ -1,0 +1,21 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "zecured-base"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+zecured-policy = { path = "../policy" }
+alloy.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+hex.workspace = true
+# H-01: the open-vault stamp (already in the lock file, through alloy and the Zcash crates).
+sha2 = "0.10"
+
+[dev-dependencies]
+tokio.workspace = true

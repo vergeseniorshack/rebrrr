@@ -1,0 +1,29 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "zecured-wallet"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+zecured-zcash-ops = { path = "../signer/crates/zcash-ops" }
+zecured-base = { path = "../signer/crates/base-client" }
+zecured-policy = { path = "../signer/crates/policy" }
+zecured-deposit-witness = { path = "../signer/crates/deposit-witness" }
+zecured-swap = { path = "../swap/core" }
+orchard.workspace = true
+pczt.workspace = true
+zcash_protocol.workspace = true
+zcash_keys.workspace = true
+alloy.workspace = true
+reqwest.workspace = true
+tokio.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+hex.workspace = true
+clap.workspace = true
+rand_core_06.workspace = true
+rand_010.workspace = true

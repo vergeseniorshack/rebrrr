@@ -1,0 +1,92 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Signer / node state (FROST key packages, wallet DBs, salts)
+signer/data/
+signer/data-theft-demo/
+# W-6: the signers' treasury keys file (docs/OPERATORS.md)
+treasury-keys.json
+infra/data/
+*.sqlite
+*.sqlite-journal
+*.db
+
+# Rust
+target/
+
+# Foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+contracts/broadcast/**/dry-run/
+contracts/broadcast/**/*.recovery.lock
+contracts/config/*.local.json
+
+# Node / Next.js
+node_modules/
+# The site's tooling output (site/dev: Playwright results and review screenshots)
+site/dev/test-results/
+site/dev/playwright-report/
+site/dev/shots/
+.next/
+out/
+*.tsbuildinfo
+.vercel
+
+# Vendored reference sources (fetched by scripts/fetch-refs.sh)
+docs/ref/vendor/
+
+# Logs
+*.log
+
+# Local state directories (vault keys, node stores), wherever a command runs from
+data/
+
+# What documented commands write where they run (README, DEMO.md, OPERATIONS.md, the tier2 host): viewing keys,
+# witnesses, receipts and seals, signed requests. Never published.
+/ufvk.txt
+*.ufvk
+/f[1-3].json
+*.receipt
+*.seal.json
+/witness.json
+/violation.json
+/vault.json
+/opening.json
+/receipt.bin
+/seal.json
+/p254.bin
+/tx.json
+/req.json
+/sig.*.json
+/bundle.json
+# A loan's key backup from the app: it carries the loan's owner key.
+zecured-loan-backup-*.json
+*.env
+
+# Editor and OS leftovers
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.orig
+*.rej
+
+# Internal planning documents (not published)
+docs/private/
+
+# Local tool configuration
+.claude/
+
+# Python bytecode
+__pycache__/
+*.pyc

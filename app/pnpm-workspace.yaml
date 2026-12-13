@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# pnpm settings for this standalone project.
+# Every resolved package version (direct and transitive) must have been published at
+# least 14 days (20160 minutes) before installation.
+minimumReleaseAge: 20160

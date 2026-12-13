@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+/target
+**/*.rs.bk
+.vscode
+**/*.html
+/lean/.lake
+/lean/work
+__pycache__/
